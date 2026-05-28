@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="keywords" content="CS-sektionen, CS, sektion, datasektion, dokument, protokoll">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content ="dokument">
+	<meta name="author" content="Emma Edlund">
+	<link rel="icon" type="images/favicon.ico" href="Images/CS-logga.png">
+	<link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=League%20Spartan" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Tilt%20Warp" rel="stylesheet">
+	<link rel="stylesheet" href="/css/general.css">
+	<link rel="stylesheet" href="/css/dokument.css">
+	<title> Dokument - CS-sektionen </title>
+</head>
+
+<body>
+
+	<div class="home-logo">
+		<a class="logo-link" href="index.html" hreflang="sv">
+			<span>
+				<img src="./Images/CS-logga.png" alt="Länk till huvudsidan">
+			</span>
+		</a>
+	</div>
+	
+	<header>
+		<nav class="navbar-wide">
+
+			<ul class="header-list1">
+				<li>
+					<button class="navitem-has-children" onclick="dropdown(1)">Om sektionen ></button>
+					<ul class="navitem-children" id="navitem-dropdown-1">
+						<li class="navitem-has-no-children"><a href="styrelsen.html">Styrelsen</a></li>
+						<li class="navitem-has-no-children"><a href="dokument.html" >Dokument</a></li>
+						<li class="navitem-has-no-children"><a href="sektionsmote.html">Sektionsmöten</a></li>
+					</ul>
+				</li>
+				<li>
+					<button class="navitem-has-children" onclick="dropdown(2)">Event ></button>
+					<ul class="navitem-children" id="navitem-dropdown-2">
+						<li class="navitem-has-no-children"><a href="kalender.html">Kalender</a></li>
+						<li class="navitem-has-no-children"><a href="aktiviteter.html">Aktiviteter</a></li>
+					</ul>
+				</li>
+				<li class="navitem-has-no-children"><a href="undergrupper.html">Undergrupper</a></li>
+			</ul>
+
+			<ul class="header-list2">
+				<li class="navitem-has-no-children"><a href="newstudents.html">Ny student</a></li>
+				<li class="navitem-has-no-children"><a href="companies.html">För företag</a></li>
+				<li class="contact-button"><a href="contact.html">Kontakt</a></li>
+			</ul>
+		</nav>
+		<nav class="navbar-resp">
+			<div class="sidebar">
+				<ul class="header-list">
+					<li>
+						<button class="navitem-has-children" onclick="dropdown(1)">Om sektionen ></button>
+						<ul class="navitem-children">
+							<li class="navitem-has-no-children"><a href="styrelsen.html">Styrelsen</a></li>
+							<li class="navitem-has-no-children"><a href="dokument.html" >Dokument</a></li>
+							<li class="navitem-has-no-children"><a href="sektionsmote.html">Sektionsmöten</a></li>
+						</ul>
+					</li>
+					<li>
+						<button class="navitem-has-children" onclick="dropdown(2)">Event ></button>
+						<ul class="navitem-children">
+							<li class="navitem-has-no-children"><a href="kalender.html">Kalender</a></li>
+							<li class="navitem-has-no-children"><a href="aktiviteter.html">Aktiviteter</a></li>
+						</ul>
+					</li>
+					<li class="navitem-has-no-children"><a href="undergrupper.html">Undergrupper</a></li>
+					<li class="navitem-has-no-children"><a  href="newstudents.html">Ny student</a></li>
+					<li class="navitem-has-no-children"><a  href="companies.html">För företag</a></li>
+				</ul>
+
+				<button class="close-button" onclick="XXX">✖</button>
+			</div>
+
+			<button class="hamburger" onclick="XXX">☰</button>
+			<div class="contact-button"><a href="contact.html">Kontakt</a></div>
+		</nav>
+
+		<script>
+			/* When the user clicks on the button, 
+			toggle between hiding and showing the dropdown content */
+			function dropdown(num) {
+				document.getElementById("navitem-dropdown-"+num).classList.toggle("show");
+			}
+
+			// Close the dropdown if the user clicks outside of it
+			window.onclick = function(e) {
+			if (!e.target.matches('.navitem-has-children')) {
+				var myDropdown = document.getElementById("navitem-dropdown-"+num);
+					if (myDropdown.classList.contains('show')) {
+						myDropdown.classList.remove('show');
+					}
+				}
+			}
+		</script>
+	</header>
+	
+	<div class="container">
+		<div class="heading-frame">
+			<div class="heading-card">
+				<h1>Dokument</h1>
+				<div class="heading-card-content">
+					<h2>Arkiverat material och information</h2>
+					<p>När dagarna är långa och det inte finns mycket annat att göra går det alltid att fördriva tiden i CS egna dator. 
+					Lite gammal må den vara men innehållar mycket arkiverat material från sektionen. Du kan hitta allt från mötesprotokoll, 
+					stadgar, reglemente, och andra trevligheter. Söker du ett dokument som ej finns att hitta på denna sida så kan du kontakta 
+					någon i styrelsen. På grund av lågt minne på denna relik skickas du vidare till CS drive då du går in i någon av mapparna. </p>
+				</div>
+			</div>
+			<svg class="diagonal-line" preserveAspectRatio="none">
+				<line x1="0" y1="85%" x2="100%" y2="100%" stroke="var(--border-blue)" stroke-width="4" vector-effect="non-scaling-stroke"/>
+			</svg>
+		</div>
+
+		<main id="main">
+			<div id="computer-container">
+				<div class="small-info-card">
+					<h3>CS Dator</h2>
+				</div>
+				<div id="computer-frame">
+					<div id="computer-screen">
+						<div id="folder-grid">
+							<a href="https://drive.google.com/drive/folders/1peOaj3nHz2e2iC-mgPjXiBPUmBrSJYnA?usp=sharing" target="_blank"><button class="folder-button">
+								<img src="/Images/High-Res_XP_Icons/Folder Closed.ico" alt="Styrelsesammanträde">
+								<p>Styrelse- sammanträden</p>
+							</button></a>
+							<a href="https://drive.google.com/drive/folders/1lu-tczpqDbdeAbHi0Wh7rHpSqcAJ8zMz?usp=sharing" target="_blank"><button class="folder-button">
+								<img src="/Images/High-Res_XP_Icons/Folder Closed.ico" alt="Stormöten">
+								<p>Stormöten</p>
+							</button></a>
+							<a href="https://drive.google.com/file/d/1U3fdo3mHEqjdeSW9fvyBmP_yBvjQfNJY/view?usp=sharing" target="_blank"><button class="folder-button">
+								<img src="/Images/High-Res_XP_Icons/File.ico" alt="Stadgar">
+								<p>Stadgar</p>
+							</button></a>
+							<a href="https://drive.google.com/file/d/1mpTTlN1ULU13OgS9k8W1iT-fgosDbnzA/view?usp=sharing" target="_blank"><button class="folder-button">
+								<img src="/Images/High-Res_XP_Icons/File.ico" alt="Reglemente">
+								<p>Reglemente</p>
+							</button></a>
+							<a href="https://drive.google.com/drive/folders/1eAcasmS5rlIGwKqkcIXJJTwy5cL8qQD-?usp=sharing" target="_blank"><button class="folder-button">
+								<img src="/Images/High-Res_XP_Icons/Folder%20Closed.ico" alt="Verksamhetsberättelser">
+								<p>Verksamhets- berättelser</p>
+							</button></a>
+							<a href="https://drive.google.com/drive/folders/1ks7k0F2veSk2Cv2vIPaY4-hx6bIdeYfy?usp=sharing" target="_blank"><button class="folder-button">
+								<img src="/Images/High-Res_XP_Icons/Folder%20Closed.ico" alt="Arkiv">
+								<p>Arkiv</p>
+							</button></a>
+						</div>
+						<div id="computer-footer">
+							<img src="/Images/windows-xp-icon.png" alt="windows logga">
+						</div>	
+					</div>
+				</div>
+			</div>
+
+			<form action="mailto:kommunikation@cssektionen.se" method="GET" id="form">
+				<h2>Dokumentförfrågan</h2>
+				<label for="name">Namn</label>
+				<input id ="name" name="name" type="text" placeholder="Förnamn Efternamn">
+				<label for="email">Mejladdress</label>
+				<input id="email" name="E-mail Address" type="email" placeholder="din@mejl.se">
+				<label for="doc-name">Dokument som begärs</label>
+				<input id="doc-name" name="doc-name" type="text" placeholder="dokumentnamn">
+				<label for="message">Meddelande</label>
+				<textarea id="message" name="body" placeholder="Om du har frågor eller specifika detaljer, skriv dem här..."></textarea>
+				<input class="filled-button" type="submit" value="SKICKA">
+			</form>
+		</main>
+
+		<footer>
+			<div class="footer-links" id="contact-links">
+				<h4>Kontakt</h4>
+				<p>Företagsärenden: <a href="mailto:arbetsmarknad@cssektionen.se">arbetsmarknad@cssektionen.se</a></p>
+				<p>Trivsel: <a href="mailto:studiesocial@cssektionen.se">studiesocial@cssektionen.se</a></p>
+				<p>Övrigt: <a href="mailto:kommunikation@cssektionen.se">kommunikation@cssektionen.se</a></p>
+			</div>
+
+			<div class="middle">
+				<div class="social-media-logos">
+					<a class="instagram-link" href="https://www.instagram.com/cs_sektionen/" hreflang="sv">
+						<span class="logo">
+							<img src="./Images/Instagram.png" alt="Länk till CS Instagram">
+						</span>
+					</a>
+
+					<a class="discord-link" href="https://discord.gg/XW3Ry7eZbQ" hreflang="sv">
+						<span class="logo">
+							<img src="./Images/Discord.png" alt="Länk till CS Discord">
+						</span>
+					</a>
+
+					<a class="hitract-link" href="https://open.hitract.se/HitClub/1662" hreflang="sv">
+						<span class="logo">
+							<img src="./Images/Hitract-ihålig.png" alt="Länk till CS Hitract">
+						</span>
+					</a>
+				</div>
+				<p>Webbdesign: Emma Edlund, Irma Eljenmyr</p>
+			</div>
+
+			<div class="footer-links" id="program-links">
+				<h4>Programsidor</h4>
+				<a href="https://www.umu.se/utbildning/program/civilingenjorsprogrammet-i-interaktion-och-design/">Civilingenjörsprogrammet
+                    i interaktion &amp; design</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/civilingenjorsprogrammet-i-teknisk-datavetenskap/">Civilingenjörsprogrammet
+                    i teknisk datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/kandidatprogrammet-i-datavetenskap/">Kandidatprogrammet i
+                    datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/masterprogrammet-i-datavetenskap/">Masterprogrammet i
+                    datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/masterprogrammet-i-artificiell-intelligens/">Masterprogrammet
+                    i artificiell intelligens</a>
+				<p> </p>
+			</div>
+
+		</footer>
+	</div>
+
+</body>
+
+</html>

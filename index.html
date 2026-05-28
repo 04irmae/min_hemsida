@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="keywords" content="CS-sektionen, CS, sektion, datasektion, umeå, universitet, NTK">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content ="startsida">
+	<meta name="author" content="Emma Edlund, Irma Eljenmyr">
+	<link rel="icon" type="images/favicon.ico" href="Images/CS-logga.png">
+	<link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=League%20Spartan" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Tilt%20Warp" rel="stylesheet">
+	<link rel="stylesheet" href="/css/general.css">
+	<link rel="stylesheet" href="/css/homepage.css">
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>	
+	<script src="/javascript/jquery-4.0.0.min.js"></script>
+	<title> Hem - CS-sektionen </title>
+</head>
+
+<body>
+
+	<div class="home-logo">
+		<a class="logo-link" href="index.html" hreflang="sv">
+			<span>
+				<img src="./Images/CS-logga.png" alt="Länk till huvudsidan">
+			</span>
+		</a>
+	</div>
+	
+	<header>
+		<nav class="navbar-wide">
+			<ul class="header-list1">
+				<li>
+					<button class="navitem-has-children" onclick="dropdown(1)">Om sektionen ></button>
+					<ul class="navitem-children" id="navitem-dropdown-1">
+						<li class="navitem-has-no-children"><a href="styrelsen.html">Styrelsen</a></li>
+						<li class="navitem-has-no-children"><a href="dokument.html" >Dokument</a></li>
+						<li class="navitem-has-no-children"><a href="sektionsmote.html">Sektionsmöten</a></li>
+					</ul>
+				</li>
+				<li>
+					<button class="navitem-has-children" onclick="dropdown(2)">Event ></button>
+					<ul class="navitem-children" id="navitem-dropdown-2">
+						<li class="navitem-has-no-children"><a href="kalender.html">Kalender</a></li>
+						<li class="navitem-has-no-children"><a href="aktiviteter.html">Aktiviteter</a></li>
+					</ul>
+				</li>
+				<li class="navitem-has-no-children"><a href="undergrupper.html">Undergrupper</a></li>
+			</ul>
+			<ul class="header-list2">
+				<li class="navitem-has-no-children"><a href="newstudents.html">Ny student</a></li>
+				<li class="navitem-has-no-children"><a href="companies.html">För företag</a></li>
+				<li class="contact-button"><a href="contact.html">Kontakt</a></li>
+			</ul>
+		</nav>
+
+		<nav class="navbar-resp">
+			<div class="sidebar">
+				
+				<button class="close-button" onclick="phoneNavClose()">✖</button>
+
+				<ul class="header-list">
+					<li>
+						<button class="navitem-has-children" onclick="dropdown(1)">Om sektionen ></button>
+						<ul class="navitem-children">
+							<li class="navitem-has-no-children"><a href="styrelsen.html">Styrelsen</a></li>
+							<li class="navitem-has-no-children"><a href="dokument.html" >Dokument</a></li>
+							<li class="navitem-has-no-children"><a href="sektionsmote.html">Sektionsmöten</a></li>
+						</ul>
+					</li>
+					<li>
+						<button class="navitem-has-children" onclick="dropdown(2)">Event ></button>
+						<ul class="navitem-children">
+							<li class="navitem-has-no-children"><a href="kalender.html">Kalender</a></li>
+							<li class="navitem-has-no-children"><a href="aktiviteter.html">Aktiviteter</a></li>
+						</ul>
+					</li>
+					<li class="navitem-has-no-children"><a href="undergrupper.html">Undergrupper</a></li>
+					<li class="navitem-has-no-children"><a  href="newstudents.html">Ny student</a></li>
+					<li class="navitem-has-no-children"><a  href="companies.html">För företag</a></li>
+				</ul>
+
+			</div>
+
+			<button class="hamburger" onclick="phoneNavOpen()">☰</button>
+			
+			<div class="contact-button">
+				<a href="contact.html">Kontakt</a>
+			</div>
+		</nav>
+		
+		<script>
+			/* When the user clicks on the button, 
+			toggle between hiding and showing the dropdown content */
+			function dropdown(num) {
+				document.getElementById("navitem-dropdown-"+num).classList.toggle("show");
+			}
+
+			// Close the dropdown if the user clicks outside of it
+			window.onclick = function(e) {
+			if (!e.target.matches('.navitem-has-children')) {
+				var myDropdown = document.getElementById("navitem-dropdown-"+num);
+					if (myDropdown.classList.contains('show')) {
+						myDropdown.classList.remove('show');
+					}
+				}
+			}
+		</script>
+	</header>
+	
+	<div class="container">
+		<div class="heading-frame">
+			<div class="heading-content">
+				<section class="heading-card">
+					<div class="card-headers">
+						<h1>CS-SEKTIONEN</h1>
+						<h2>vid Umeå Universitet</h2>
+					</div>
+					<div class="card-content">
+						<p> CS-sektionen (där CS står för “Computing Science”) vid Umeå Universitet arbetar för att 
+							studenter på Datavetenskap och Interaktion & Design ska få en så bra och givande studietid 
+							som möjligt. Vi håller i evenemang som sittningar och LAN, har koll på kvalitén på din 
+							utbildning – både det som händer i och utanför föreläsningssalarna – har kontakt med 
+							företag, och, inte minst: hjälper till att arrangera mottagningen.
+						</p>
+						<a href="#NTK" class="filled-button" id="scroll">Bli medlem</a>
+					</div>
+				</section>
+				<img src="./Images/CS-logga.png" alt="CS-sektionens logga">
+			</div>
+			<svg class="diagonal-line" preserveAspectRatio="none">
+				<line x1="0" y1="85%" x2="100%" y2="100%" stroke="var(--border-blue)" stroke-width="4" vector-effect="non-scaling-stroke"/>
+			</svg>
+		</div>
+
+		<main id="main">
+			<div class="info-card-container reveal">
+				<img src="./Images/clubx2019.jpg" alt="club på Origo">
+				<div class="info-text">
+					<h2>För ditt studentliv</h2>
+					<p>CS-sektionen är till för att främja ditt studentliv på något av våra program. Vi arrangerar sociala evenemang, 
+					studiekvällar och intressegrupper för att göra din studietid så bra som möjligt. Oavsett vad du är intresserad av 
+					är du alltid välkommen hos oss. Håll utkik i vår kalender för att se nästa evenemang.</p>
+				</div>
+			</div>
+
+			<div class="info-card-container reveal">
+				<div class="info-text">
+					<h2>Bästa välkomnandet</h2>
+					<p>Varje år börjar ett gäng nya studenter på något av programmen under CS-sektionen, och vi ser till att alla ska få det 
+					bästa välkomnandet genom en tre veckors mottagning. Kanske är du en ny student? På sidan "Ny student" har vi sammanställt
+					saker som är bra att ha koll på när du börjar. 
+					</p>
+				</div>
+				<img src="./Images/dammplasket.jpg" alt="Dammplasket i campusdammen">
+			</div>
+
+			<div class="program-card">
+				<div class="carousel-container">
+					<button class="prev"></button>
+					<div class="carousel-track">
+						<div class="carousel-slide"><div class="program-image-content">
+							<img src="Images/c.png" alt="logga">
+						</div></div>
+						<div class="carousel-slide"><div class="program-image-content">
+							<img src="Images/dv.png" alt="logga">
+						</div></div>
+						<div class="carousel-slide"><div class="program-image-content">
+							<img src="Images/id.png" alt="logga">
+						</div></div>
+					</div>
+					<button class="next"></button>
+				</div>
+				
+				<div class="program-text-content">
+					<h2>Program</h2>
+					<p> Om du tillhör någon av följande: </p>
+						
+					<ul>
+						<li>Civilingenjörsprogrammet i Interaktion & Design</li>
+						<li>Civilingenjörsprogrammet i Teknisk Datavetenskap</li>
+						<li>Kandidatprogrammet i Datavetenskap</li>
+						<li>Övriga studenter som läser merparten av sina kurser under Institutionen för Datavetenskap</li>
+					</ul>
+					
+					<p>
+					så är CS din sektion. Vi strävar efter att erbjuda något för alla våra medlemmar, men tycker du att 
+					något saknas så finns det alltid möjlighet att driva igenom egna idéer!
+					</p>
+				</div>
+			</div>	
+
+			<div id="NTK" class="info-card-container reveal">
+				<div class="info-text">
+					<h2>NTK och medlemskap</h2>
+					<p>CS-sektionen är en sektion under NTK, Umeå naturvetar- och teknologkår. 
+					Som medlem får du hjälp i frågor rörande dina rättigheter samt tillgång till massor av studentrabatter, 
+					bland annat billigare kaffe i fiket Mitum. Om du inte är medlem i kåren är du inte heller medlem i CS-sektionen,
+					så passa på att bli det!
+					</p>
+					<div class="info-text__buttons">
+						<a class="filled-button" href="https://www.ntkumea.se/medlemskap/">Bli medlem</a>
+						<a class="empty-button" href="https://www.ntkumea.se/">Mer om NTK</a>
+					</div>
+				</div>
+				<div class="ntk-image-container"><img src="./Images/NTK-logga.png" alt="logga NTK"></div>
+			</div>
+
+			<div class="contact-container reveal">
+				<div class="contact-info-text">
+					<h2>Kontakt</h2>
+					<p>Beroende på vad ditt ärende gäller så finns det olika sätt att ta kontakt med oss. Kontaktuppgifter
+					till samtliga styrelsemedlemmar hittar du här. Är du osäker på vem du ska kontakta kan du alltid skicka 
+					ett DM på instagram, alternativ kontakta kommunikationsutskottet för vidare hänvisning.</p>
+				</div>
+				<div class="contact-info-cards">
+					<div class="small-info-card">
+						<h3>Företagsärenden</h3>
+						<a href="mailto:arbetsmarknad@cssektionen.se">arbetsmarknad@cssektionen.se</a>
+					</div>
+					<div class="small-info-card">
+						<h3>Trivsel</h3>
+						<a href="mailto:studiesocial@cssektionen.se">studiesocial@cssektionen.se</a>
+					</div>
+					<div class="small-info-card">
+						<h3>Styrelsen</h3>
+						<a href="styrelsen.html">Styrelsens infosida</a>
+					</div>
+					<div class="small-info-card">
+						<h3>Övrigt</h3>
+						<a href="mailto:kommunikation@cssektionen.se">kommunikation@cssektionen.se</a>
+					</div>
+				</div>
+			</div>
+		</main>
+
+		<footer>
+			<div class="footer-links" id="contact-links">
+				<h4>Kontakt</h4>
+				<p>Företagsärenden: <a href="mailto:arbetsmarknad@cssektionen.se">arbetsmarknad@cssektionen.se</a></p>
+				<p>Trivsel: <a href="mailto:studiesocial@cssektionen.se">studiesocial@cssektionen.se</a></p>
+				<p>Övrigt: <a href="mailto:kommunikation@cssektionen.se">kommunikation@cssektionen.se</a></p>
+			</div>
+
+			<div class="middle">
+				<div class="social-media-logos">
+					<a class="instagram-link" href="https://www.instagram.com/cs_sektionen/" hreflang="sv">
+						<span class="logo">
+							<img src="./Images/Instagram.png" alt="Länk till CS Instagram">
+						</span>
+					</a>
+
+					<a class="discord-link" href="https://discord.gg/XW3Ry7eZbQ" hreflang="sv">
+						<span class="logo">
+							<img src="./Images/Discord.png" alt="Länk till CS Discord">
+						</span>
+					</a>
+
+					<a class="hitract-link" href="https://open.hitract.se/HitClub/1662" hreflang="sv">
+						<span class="logo">
+							<img src="./Images/Hitract-ihålig.png" alt="Länk till CS Hitract">
+						</span>
+					</a>
+				</div>
+				<p>Webbdesign: Emma Edlund, Irma Eljenmyr</p>
+			</div>
+
+			<div class="footer-links" id="program-links">
+				<h4>Programsidor</h4>
+				<a href="https://www.umu.se/utbildning/program/civilingenjorsprogrammet-i-interaktion-och-design/">Civilingenjörsprogrammet
+                    i interaktion &amp; design</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/civilingenjorsprogrammet-i-teknisk-datavetenskap/">Civilingenjörsprogrammet
+                    i teknisk datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/kandidatprogrammet-i-datavetenskap/">Kandidatprogrammet i
+                    datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/masterprogrammet-i-datavetenskap/">Masterprogrammet i
+                    datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/masterprogrammet-i-artificiell-intelligens/">Masterprogrammet
+                    i artificiell intelligens</a>
+				<p> </p>
+			</div>
+		</footer>
+	</div>
+
+	<script src="/javascript/carousel.js"></script>
+	<script src="/javascript/scrollAnimate.js"></script>
+	<script src="/javascript/introAnimate.js"></script>
+	<script src="/javascript/scrollToID.js"></script>
+</body>
+
+</html>

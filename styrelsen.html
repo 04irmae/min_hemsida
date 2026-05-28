@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="keywords" content="CS-sektionen, CS, sektion, datasektion, umeå, universitet, NTK">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content ="kontaktsida">
+	<meta name="author" content="Emma Edlund, Irma Eljenmyr">
+	<link rel="icon" type="images/favicon.ico" href="Images/CS-logga.png">
+	<link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=League%20Spartan" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Tilt%20Warp" rel="stylesheet">
+	<link rel="stylesheet" href="css/general.css">
+	<link rel="stylesheet" href="css/styrelsen.css">
+	<title> Styrelsen - CS-sektionen </title>
+</head>
+
+<body>
+
+	<div class="home-logo">
+		<a class="logo-link" href="index.html" hreflang="sv">
+			<span>
+				<img src="Images/CS-logga.png" alt="Länk till huvudsidan">
+			</span>
+		</a>
+	</div>
+
+	<header>
+		<nav class="navbar-wide">
+
+			<ul class="header-list1">
+				<li>
+					<button class="navitem-has-children" onclick="dropdown(1)">Om sektionen ></button>
+					<ul class="navitem-children" id="navitem-dropdown-1">
+						<li class="navitem-has-no-children"><a href="styrelsen.html">Styrelsen</a></li>
+						<li class="navitem-has-no-children"><a href="dokument.html" >Dokument</a></li>
+						<li class="navitem-has-no-children"><a href="sektionsmote.html">Sektionsmöten</a></li>
+					</ul>
+				</li>
+				<li>
+					<button class="navitem-has-children" onclick="dropdown(2)">Event ></button>
+					<ul class="navitem-children" id="navitem-dropdown-2">
+						<li class="navitem-has-no-children"><a href="kalender.html">Kalender</a></li>
+						<li class="navitem-has-no-children"><a href="aktiviteter.html">Aktiviteter</a></li>
+					</ul>
+				</li>
+				<li class="navitem-has-no-children"><a href="undergrupper.html">Undergrupper</a></li>
+			</ul>
+
+			<ul class="header-list2">
+				<li class="navitem-has-no-children"><a href="newstudents.html">Ny student</a></li>
+				<li class="navitem-has-no-children"><a href="companies.html">För företag</a></li>
+				<li class="contact-button"><a href="contact.html">Kontakt</a></li>
+			</ul>
+		</nav>
+		<nav class="navbar-resp">
+			<div class="sidebar">
+				<ul class="header-list">
+					<li>
+						<button class="navitem-has-children" onclick="dropdown(1)">Om sektionen ></button>
+						<ul class="navitem-children">
+							<li class="navitem-has-no-children"><a href="styrelsen.html">Styrelsen</a></li>
+							<li class="navitem-has-no-children"><a href="dokument.html" >Dokument</a></li>
+							<li class="navitem-has-no-children"><a href="sektionsmote.html">Sektionsmöten</a></li>
+						</ul>
+					</li>
+					<li>
+						<button class="navitem-has-children" onclick="dropdown(2)">Event ></button>
+						<ul class="navitem-children">
+							<li class="navitem-has-no-children"><a href="kalender.html">Kalender</a></li>
+							<li class="navitem-has-no-children"><a href="aktiviteter.html">Aktiviteter</a></li>
+						</ul>
+					</li>
+					<li class="navitem-has-no-children"><a href="undergrupper.html">Undergrupper</a></li>
+					<li class="navitem-has-no-children"><a  href="newstudents.html">Ny student</a></li>
+					<li class="navitem-has-no-children"><a  href="companies.html">För företag</a></li>
+				</ul>
+
+				<button class="close-button" onclick="XXX">✖</button>
+			</div>
+
+			<button class="hamburger" onclick="XXX">☰</button>
+			<div class="contact-button"><a href="contact.html">Kontakt</a></div>
+		</nav>
+
+		<script>
+			/* When the user clicks on the button, 
+			toggle between hiding and showing the dropdown content */
+			function dropdown(num) {
+				document.getElementById("navitem-dropdown-"+num).classList.toggle("show");
+			}
+
+			// Close the dropdown if the user clicks outside of it
+			window.onclick = function(e) {
+			if (!e.target.matches('.navitem-has-children')) {
+				var myDropdown = document.getElementById("navitem-dropdown-"+num);
+					if (myDropdown.classList.contains('show')) {
+						myDropdown.classList.remove('show');
+					}
+				}
+			}
+		</script>
+	</header>
+
+	<div class="container">
+
+		<div class="heading-frame">
+			<div class="heading-content">
+				<section class="heading-card">
+					<h1>Styrelsen</h1>
+					<div class="card-content">
+						<p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean fringilla tortor nisi, vel viverra 
+							metus sollicitudin nec. Vestibulum lectus dui, vulputate ac sapien vitae, sagittis congue mi. 
+							Aliquam et condimentum dui. Phasellus ut nulla purus. Aliquam quis dolor malesuada, mattis dolor 
+							non, accumsan diam. Maecenas eleifend hendrerit tortor ut fringilla.
+						</p>
+					</div>
+				</section>
+			</div>
+			<svg class="diagonal-line" preserveAspectRatio="none">
+				<line x1="0" y1="85%" x2="100%" y2="100%" stroke="var(--border-blue)" stroke-width="4" vector-effect="non-scaling-stroke"/>
+			</svg>
+		</div>
+
+		<main id="main">
+			
+			<div class="styrelse-squares">
+				<div class="styrelse-kategori">
+					<div class="kategori-beskrivning">
+						<h2>Presidiet</h2>
+						<p>Här är en liten kort beskrivning av presidiet och vad de gör etc etc.</p>
+					</div>
+
+					<div class="program-card">
+						<div class="bild-rubrik">
+							<img src="Images/styrelse-bilder/ordforande.jpg" alt="ordförande">
+							<h3 class="styrelse-h3">Henrique Röbäck Fiusa</h3>
+							<a class="styrelse-mail" href="mailto:ordforande@cssektionen.se">ordförande@cssektionen.se</a>
+						</div>
+						<div class="square-text">
+							<h4 class="styrelse-h4">Ordförande</h4>
+							<p>Som ordförande har du högsta ansvar för att se till att det som beslutas 
+								på stormöten (av medlemmarna) genomförs så långt det är möjligt. Ordföranden 
+								kallar till styrelsemöten och stormöten enligt stadgarna. Som ordförande är 
+								det extra viktigt att ha en översikt över sektionens funktion, förstå och agera 
+								efter stadgarna och reglementet samt leda styrelsen.
+								<br><br>
+								Ordförandena i de övriga sektionerna bildar tillsammans O-rådet, som samlas 
+								regelbundet under hela året och delar med sig av erfarenheter och information 
+								om vad som händer i sektionerna och i kåren. Här är även Kårstyrelsens ordförande 
+								oftast med, och dit kan en vända sig om osäkerheter och oklarheter.
+							</p>
+						</div>
+					</div>
+
+					<div class="program-card">
+						<div class="bild-rubrik">
+							<img src="Images/styrelse-bilder/kassor.jpg" alt="kassör">
+							<h3 class="styrelse-h3">Simon Nilsson</h3>
+							<a class="styrelse-mail" href="mailto:kassor@cssektionen.se">kassör@cssektionen.se</a>
+						</div>
+						<div class="square-text">
+							<h4 class="styrelse-h4">Kassör</h4>
+							<p>Som kassör för CS-sektionen är din uppgift att aktivt delta i de styrelsemötena som 
+								kommer att inträffa ungefär 1 gång varannan vecka och de aktiviteter som planerats. 
+								På dessa möten ska det diskuteras vad som sektionen för ditt år vill göra, om det 
+								finns någon aktivitet som ska planeras, om det finns något inköp som gynnar 
+								sektionen som borde göras och så vidare. Kom ihåg att du representerar ditt program 
+								och dess studenter, så om någon av studenterna kommer med ett förslag till dig på 
+								till exempel en aktivitet eller om de vill ha något inköp till sektionen ska du föra 
+								deras talan på mötena och ta upp deras förslag. Allt som görs ska alltid vara gynnsamt 
+								för de som är medlemmar i sektionen (medlemmar i NTK), de ska alltså få en förmån av 
+								detta som till exempel att ett evenemang blir billigare för medlemmar.
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="styrelse-kategori">
+					<div class="kategori-beskrivning">
+						<h2>Presidiestöd</h2>
+						<p>Här är en liten kort beskrivning av presidiestödet och vad de gör etc etc.</p>
+					</div>
+
+					<div class="program-card">
+						<div class="bild-rubrik">
+							<img src="Images/styrelse-bilder/vice.jpg" alt="vice ordförande">
+							<h3 class="styrelse-h3">Emma Montelius</h3>
+							<a class="styrelse-mail" href="mailto:vice@cssektionen.se">vice@cssektionen.se</a>
+						</div>
+						<div class="square-text">
+							<h4 class="styrelse-h4">Vice Ordförande</h4>
+							<p>Som vice ordförande delar du ordförandens arbetsuppgifter. Du jobbar för att 
+								i huvudsak lära om ordföranderollen för att på ett effektivt sätt kunna överta 
+								rollen som ordförande så att sektionens kunskap förs vidare varje år. Tillsammans 
+								med ordförande bör ni komma överens om ett system för att turas om att skicka 
+								kallelser.
+								<br><br>
+								Precis som ordförande är det extra viktigt att vice ordförande har en översikt 
+								över sektionens funktion, förstå och agera efter stadgarna och reglementet och 
+								hjälpa till att leda styrelsen.
+							</p>
+						</div>
+					</div>
+
+					<div class="program-card">
+						<div class="bild-rubrik">
+							<img src="Images/styrelse-bilder/sekreterare.jpg" alt="sekreterare">
+							<h3 class="styrelse-h3">Emma Edlund</h3>
+							<a class="styrelse-mail" href="mailto:sekreterare@cssektionen.se">sekreterare@cssektionen.se</a>
+						</div>
+						<div class="square-text">
+							<h4 class="styrelse-h4">Sekreterare</h4>
+							<p>Som Sekreterare är din uppgift att aktivt delta i de styrelsemöten, evenemang 
+								och övriga sammankomster. Alla dessa uppgifter är gemensamma för alla medlemmar 
+								i styrelsen, men sekreteraren har en speciell uppgift under styrelsemöten. 
+								Detta är att föra protokoll över vad som sägs, bestäms och tas upp. Protokollet 
+								ska sedan arkiveras, både med fysiska kopior som lämnas till NTK och med en 
+								digital kopia på CS-sektionens hemsida. Se till att din ordförande antingen 
+								lär dig hur detta fungerar (justering, justeringsdatum, korrekt “att” sats i 
+								protokoll) eller att du får en protokollskrivning utbildning. 
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="styrelse-kategori">
+					<div class="kategori-beskrivning">
+						<h2>Utskott</h2>
+						<p>Här är en liten kort beskrivning av utskotten och vad de gör etc etc.</p>
+					</div>
+
+					<div class="program-card">
+						<div class="bild-rubrik">
+							<img src="Images/styrelse-bilder/arbetsmarknad.jpg" alt="arbetsmarknadsutskottet">
+							<h3 class="styrelse-h3">Ellinor Rosenberg</h3>
+							<a class="styrelse-mail" href="mailto:arbetsmarknad@cssektionen.se">arbetsmarknad@cssektionen.se</a>
+						</div>
+						<div class="square-text">
+							<h4 class="styrelse-h4">Arbetsmarknadsutskottet</h4>
+							<p>Näringslivsfrågor. Ta kontakt med och ta emot förfrågningar från företag och anordna intressanta 
+								företagsevenemang för sektionens studenter. Du har även ansvaret för att fakturera dessa 
+								evenemang, detta görs genom att lämna uppgifter till arbetsmarknadsutskottets ordförande vid 
+								NTK. Du kan även behöva organisera dessa event, så som t.ex. se till att lunch köps in till 
+								lunchföreläsningar.
+								<br><br>
+								Denna post är en av dom mest krävande poster i sektionen då det alltid finns mer kontakter att 
+								binda och företag att samarbeta med. Ett tips för dig som sitter på denna post är att vid 
+								perioder av mycket arbete, ta hjälp av andra i styrelsen som inte har lika mycket att göra, 
+								t.ex. utbildningsbevakning eller egon. Ett mål för denna post bör vara att skaffa sig ett 
+								eget utskott som hjälper till med arbetsmarknadsarbetet.
+							</p>
+						</div>
+					</div>
+
+					<div class="program-card">
+						<div class="bild-rubrik">
+							<img src="Images/styrelse-bilder/kommunikation.jpg" alt="Kommunikationsutskottet">
+							<h3 class="styrelse-h3">Irma Eljenmyr</h3>
+							<a class="styrelse-mail" href="mailto:kommunikation@cssektionen.se">kommunikation@cssektionen.se</a>
+						</div>
+						<div class="square-text">
+							<h4 class="styrelse-h4">Kommunikationsutskottet</h4>
+							<p>Ansvarar för att information når ut till medlemmarna, och gör PR åt sektionen och kåren (om en 
+								är med i enheten). I detta ingår att hålla våra informationskanaler aktiva och attraktiva 
+								så att medlemmar får den informationen vi vill förmedla samt att vi ska locka nya medlemmar.
+							</p>
+						</div>
+					</div>
+
+					<div class="program-card">
+						<div class="bild-rubrik">
+							<img src="Images/styrelse-bilder/studiesocial.jpg" alt="studiesociala utskottet">
+							<h3 class="styrelse-h3">Wilma Henriksson</h3>
+							<a class="styrelse-mail" href="mailto:studiesocial@cssektionen.se">studiesocial@cssektionen.se</a>
+						</div>
+						<div class="square-text">
+							<h4 class="styrelse-h4">Studiesociala utskottet</h4>
+							<p>Ansvarar kring studiesociala frågor såsom: mobbning, lärare som felbehandlar 
+								studenter, diskriminering och andra aspekter som påverkar den sociala 
+								upplevelsen för studenter. Ingår även till viss del i rollen att försöka se 
+								till att det händer evenemang och dylikt så att studenter även har möjlighet 
+								till att socialisera på fritiden.
+								<br><br>
+								De problem som tas upp till den studiesocialt ansvarige som denne själv inte 
+								har befogenhet/kunskap för att klara av tas upp med den studiesocialt ansvarige 
+								på NTK. 
+							</p>
+						</div>
+					</div>
+
+					<div class="program-card">
+						<div class="bild-rubrik">
+							<img src="Images/styrelse-bilder/lukas.jpg" alt="Utbildningsbevakningsutskottet">
+							<h3 class="styrelse-h3">Tova Backlund</h3>
+							<a class="styrelse-mail" href="mailto:utbildning@cssektionen.se">utbildning@cssektionen.se</a>
+						</div>
+						<div class="square-text">
+							<h4 class="styrelse-h4">Utbildningsbevakningsutskottet</h4>
+							<p>Som representant för CS-sektionen inom utbildningsbevakningsenheten har du som skyldighet 
+								att hjälpa de studenter som vänder sig till dig med problem rörande utbildning och/eller 
+								studiesituation samt informera studenterna om deras rättigheter. Som sittande i utskottet 
+								inom utbildningsbevakning är du skyldig att arbeta för att uppmärksamma och driva de 
+								frågor som är relevanta för studenterna inom din sektion. Dessa rör allt mellan kvalitén 
+								på utbildningen till olika frågor om studentens rättigheter och skyldigheter vid Umeå 
+								universitet.
+								<br><br>
+								Du bör även ta en aktiv roll för att utveckla kvaliteten på utbildningarna, inte bara 
+								vänta på att nya studentfall.
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="styrelse-kategori">
+					<div class="kategori-beskrivning">
+						<h2>Egon</h2>
+						<p>Här är en liten kort beskrivning av egona och vad de gör etc etc.</p>
+					</div>
+
+					<div class="program-card">
+						<div class="bild-rubrik">
+							<img src="Images/styrelse-bilder/cego.jpg" alt="C-ego">
+							<h3 class="styrelse-h3">Sofia Westman</h3>
+							<a class="styrelse-mail" href="mailto:cego@cssektionen.se">cego@cssektionen.se</a>
+						</div>
+						<div class="square-text">
+							<h4 class="styrelse-h4">C-ego</h4>
+							<p>Som C-ego, DV-ego eller ID-ego representerar du Civilingenjörsprogrammet Teknisk 
+								Datavetenskaps, Interaktion och Designs eller Kanditatprogrammet i Datavetenskaps 
+								intressen inom CS-sektionen vid NTK. Din huvuduppgift är att aktivt delta vid 
+								sektionens styrelsemöten, evenemang och övriga sammanträden och på dessa värna 
+								om programmets intressen genom att se till att programmet inte bortses vid beslut 
+								och att programmets åsikter kommer fram vid diskussioner.
+							</p>
+						</div>
+					</div>
+
+					<div class="program-card">
+						<div class="bild-rubrik">
+							<img src="Images/styrelse-bilder/dvego.jpg" alt="DV-ego">
+							<h3 class="styrelse-h3">Jonathan Davidsson</h3>
+							<a class="styrelse-mail" href="mailto:dvego@cssektionen.se">dvego@cssektionen.se</a>
+						</div>
+						<div class="square-text">
+							<h4 class="styrelse-h4">DV-ego</h4>
+							<p>Som C-ego, DV-ego eller ID-ego representerar du Civilingenjörsprogrammet Teknisk 
+								Datavetenskaps, Interaktion och Designs eller Kanditatprogrammet i Datavetenskaps 
+								intressen inom CS-sektionen vid NTK. Din huvuduppgift är att aktivt delta vid 
+								sektionens styrelsemöten, evenemang och övriga sammanträden och på dessa värna 
+								om programmets intressen genom att se till att programmet inte bortses vid beslut 
+								och att programmets åsikter kommer fram vid diskussioner.
+							</p>
+						</div>
+					</div>
+
+					<div class="program-card">
+						<div class="bild-rubrik">
+							<img src="Images/styrelse-bilder/idego.jpg" alt="ID-ego">
+							<h3 class="styrelse-h3">Ture Säfsten</h3>
+							<a class="styrelse-mail" href="mailto:idego@cssektionen.se">idego@cssektionen.se</a>
+						</div>
+						<div class="square-text">
+							<h4 class="styrelse-h4">ID-ego</h4>
+							<p>Som C-ego, DV-ego eller ID-ego representerar du Civilingenjörsprogrammet Teknisk 
+								Datavetenskaps, Interaktion och Designs eller Kanditatprogrammet i Datavetenskaps 
+								intressen inom CS-sektionen vid NTK. Din huvuduppgift är att aktivt delta vid 
+								sektionens styrelsemöten, evenemang och övriga sammanträden och på dessa värna 
+								om programmets intressen genom att se till att programmet inte bortses vid beslut 
+								och att programmets åsikter kommer fram vid diskussioner.
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="styrelse-kategori">
+					<div class="kategori-beskrivning">
+						<h2>Undergrupperna</h2>
+						<p>Här är en liten kort beskrivning av undergrupperna och vad de gör etc etc.</p>
+					</div>
+
+					<div class="program-card">
+						<div class="bild-rubrik">
+							<img src="Images/styrelse-bilder/lukas.jpg" alt="Ordförande för LANbyCS">
+							<h3 class="styrelse-h3">Lukas Walther</h3>
+						</div>
+						<div class="square-text">
+							<h4 class="styrelse-h4">LANbyCS projektledare</h4>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean fringilla tortor nisi, vel viverra 
+								metus sollicitudin nec. Vestibulum lectus dui, vulputate ac sapien vitae, sagittis congue mi. 
+								Aliquam et condimentum dui. Phasellus ut nulla purus. Aliquam quis dolor malesuada, mattis dolor 
+								non, accumsan diam. Maecenas eleifend hendrerit tortor ut fringilla.
+							</p>
+						</div>
+					</div>
+
+					<div class="program-card">
+						<div class="bild-rubrik">
+							<img src="Images/styrelse-bilder/arbetsmarknad.jpg" alt="arbetsmarknadsutskottet">
+							<h3 class="styrelse-h3">Ellinor Rosenberg</h3>
+							<a class="styrelse-mail" href="mailto:gibdata2@gmail.com">gibdata2@gmail.com</a>
+						</div>
+						<div class="square-text">
+							<h4 class="styrelse-h4">GIB ordförande</h4>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean fringilla tortor nisi, vel viverra 
+								metus sollicitudin nec. Vestibulum lectus dui, vulputate ac sapien vitae, sagittis congue mi. 
+								Aliquam et condimentum dui. Phasellus ut nulla purus. Aliquam quis dolor malesuada, mattis dolor 
+								non, accumsan diam. Maecenas eleifend hendrerit tortor ut fringilla.
+							</p>
+						</div>
+					</div>
+
+					<div class="program-card">
+						<div class="bild-rubrik">
+							<img src="Images/styrelse-bilder/idego.jpg" alt="ID-ego">
+							<h3 class="styrelse-h3">Ture Säfsten</h3>
+						</div>
+						<div class="square-text">
+							<h4 class="styrelse-h4">Ansvarig märkesgruppen</h4>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean fringilla tortor nisi, vel viverra 
+								metus sollicitudin nec. Vestibulum lectus dui, vulputate ac sapien vitae, sagittis congue mi. 
+								Aliquam et condimentum dui. Phasellus ut nulla purus. Aliquam quis dolor malesuada, mattis dolor 
+								non, accumsan diam. Maecenas eleifend hendrerit tortor ut fringilla.
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</main>
+
+
+		<footer>
+			<div class="footer-links" id="contact-links">
+				<h4>Kontakt</h4>
+				<p>Företagsärenden: <a href="mailto:arbetsmarknad@cssektionen.se">arbetsmarknad@cssektionen.se</a></p>
+				<p>Trivsel: <a href="mailto:studiesocial@cssektionen.se">studiesocial@cssektionen.se</a></p>
+				<p>Övrigt: <a href="mailto:kommunikation@cssektionen.se">kommunikation@cssektionen.se</a></p>
+			</div>
+
+			<div class="middle">
+				<div class="social-media-logos">
+					<a class="instagram-link" href="https://www.instagram.com/cs_sektionen/" hreflang="sv">
+						<span class="logo">
+							<img src="Images/Instagram.png" alt="Länk till CS Instagram">
+						</span>
+					</a>
+
+					<a class="discord-link" href="https://discord.gg/XW3Ry7eZbQ" hreflang="sv">
+						<span class="logo">
+							<img src="Images/Discord.png" alt="Länk till CS Discord">
+						</span>
+					</a>
+
+					<a class="hitract-link" href="https://open.hitract.se/HitClub/1662" hreflang="sv">
+						<span class="logo">
+							<img src="Images/Hitract-ihålig.png" alt="Länk till CS Hitract">
+						</span>
+					</a>
+				</div>
+				<p>Webbdesgn: Emma Edlund, Irma Eljenmyr</p>
+			</div>
+
+			<div class="footer-links" id="program-links">
+				<h4>Programsidor</h4>
+				<a href="https://www.umu.se/utbildning/program/civilingenjorsprogrammet-i-interaktion-och-design/">Civilingenjörsprogrammet
+                    i interaktion &amp; design</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/civilingenjorsprogrammet-i-teknisk-datavetenskap/">Civilingenjörsprogrammet
+                    i teknisk datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/kandidatprogrammet-i-datavetenskap/">Kandidatprogrammet i
+                    datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/masterprogrammet-i-datavetenskap/">Masterprogrammet i
+                    datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/masterprogrammet-i-artificiell-intelligens/">Masterprogrammet
+                    i artificiell intelligens</a>
+				<p> </p>
+			</div>
+
+		</footer>
+	</div>
+
+</body>
+
+</html>

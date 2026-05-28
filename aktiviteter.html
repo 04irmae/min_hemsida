@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="keywords" content="CS-sektionen, CS, sektion, datasektion, umeå, universitet, NTK">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content ="startsida">
+	<meta name="author" content="Emma Edlund, Irma Eljenmyr">
+	<link rel="icon" type="images/favicon.ico" href="Images/CS-logga.png">
+	<link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=League%20Spartan" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Tilt%20Warp" rel="stylesheet">
+	<link rel="stylesheet" href="css/general.css">
+	<link rel="stylesheet" href="css/aktiviteter.css">
+	<script src="/javascript/randomImage.js"></script>
+	<title> Hem - CS-sektionen </title>
+</head>
+
+<body>
+
+	<div class="home-logo">
+		<a class="logo-link" href="index.html" hreflang="sv">
+			<span>
+				<img src="Images/CS-logga.png" alt="Länk till huvudsidan">
+			</span>
+		</a>
+	</div>
+	
+	<header>
+		<nav class="navbar-wide">
+
+			<ul class="header-list1">
+				<li>
+					<button class="navitem-has-children" onclick="dropdown(1)">Om sektionen ></button>
+					<ul class="navitem-children" id="navitem-dropdown-1">
+						<li class="navitem-has-no-children"><a href="styrelsen.html">Styrelsen</a></li>
+						<li class="navitem-has-no-children"><a href="dokument.html" >Dokument</a></li>
+						<li class="navitem-has-no-children"><a href="sektionsmote.html">Sektionsmöten</a></li>
+					</ul>
+				</li>
+				<li>
+					<button class="navitem-has-children" onclick="dropdown(2)">Event ></button>
+					<ul class="navitem-children" id="navitem-dropdown-2">
+						<li class="navitem-has-no-children"><a href="kalender.html">Kalender</a></li>
+						<li class="navitem-has-no-children"><a href="aktiviteter.html">Aktiviteter</a></li>
+					</ul>
+				</li>
+				<li class="navitem-has-no-children"><a href="undergrupper.html">Undergrupper</a></li>
+			</ul>
+
+			<ul class="header-list2">
+				<li class="navitem-has-no-children"><a href="newstudents.html">Ny student</a></li>
+				<li class="navitem-has-no-children"><a href="companies.html">För företag</a></li>
+				<li class="contact-button"><a href="contact.html">Kontakt</a></li>
+			</ul>
+		</nav>
+		<nav class="navbar-resp">
+			<div class="sidebar">
+				<ul class="header-list">
+					<li>
+						<button class="navitem-has-children" onclick="dropdown(1)">Om sektionen ></button>
+						<ul class="navitem-children">
+							<li class="navitem-has-no-children"><a href="styrelsen.html">Styrelsen</a></li>
+							<li class="navitem-has-no-children"><a href="dokument.html" >Dokument</a></li>
+							<li class="navitem-has-no-children"><a href="sektionsmote.html">Sektionsmöten</a></li>
+						</ul>
+					</li>
+					<li>
+						<button class="navitem-has-children" onclick="dropdown(2)">Event ></button>
+						<ul class="navitem-children">
+							<li class="navitem-has-no-children"><a href="kalender.html">Kalender</a></li>
+							<li class="navitem-has-no-children"><a href="aktiviteter.html">Aktiviteter</a></li>
+						</ul>
+					</li>
+					<li class="navitem-has-no-children"><a href="undergrupper.html">Undergrupper</a></li>
+					<li class="navitem-has-no-children"><a  href="newstudents.html">Ny student</a></li>
+					<li class="navitem-has-no-children"><a  href="companies.html">För företag</a></li>
+				</ul>
+
+				<button class="close-button" onclick="XXX">✖</button>
+			</div>
+
+			<button class="hamburger" onclick="XXX">☰</button>
+			<div class="contact-button"><a href="contact.html">Kontakt</a></div>
+		</nav>
+
+		<script>
+			/* When the user clicks on the button, 
+			toggle between hiding and showing the dropdown content */
+			function dropdown(num) {
+				document.getElementById("navitem-dropdown-"+num).classList.toggle("show");
+			}
+
+			// Close the dropdown if the user clicks outside of it
+			window.onclick = function(e) {
+			if (!e.target.matches('.navitem-has-children')) {
+				var myDropdown = document.getElementById("navitem-dropdown-"+num);
+					if (myDropdown.classList.contains('show')) {
+						myDropdown.classList.remove('show');
+					}
+				}
+			}
+		</script>
+	</header>
+	
+	<div class="container">
+		
+		<div class="heading-frame">
+			<div class="heading-content">
+				<section class="heading-card">
+					<div class="card-headers">
+						<h1>Aktiviteter</h1>
+					</div>
+					<div class="card-content">
+						<p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean fringilla tortor nisi, vel viverra 
+							metus sollicitudin nec. Vestibulum lectus dui, vulputate ac sapien vitae, sagittis congue mi. 
+							Aliquam et condimentum dui. Phasellus ut nulla purus. Aliquam quis dolor malesuada, mattis dolor 
+							non, accumsan diam. Maecenas eleifend hendrerit tortor ut fringilla.
+						</p>
+					</div>
+				</section>
+			</div>
+			<svg class="diagonal-line" preserveAspectRatio="none">
+				<line x1="0" y1="85%" x2="100%" y2="100%" stroke="var(--border-blue)" stroke-width="4" vector-effect="non-scaling-stroke"/>
+			</svg>
+		</div>
+
+		<main id="main">
+
+			<div class="aktiviteter">
+				<div class="info-card-container">
+					<div class="info-text">
+						<h2>Märkestisdagar</h2>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean fringilla tortor nisi, vel viverra 
+							metus sollicitudin nec. Vestibulum lectus dui, vulputate ac sapien vitae, sagittis congue mi. 
+							Aliquam et condimentum dui. Phasellus ut nulla purus. Aliquam quis dolor malesuada, mattis dolor 
+							non, accumsan diam. Maecenas eleifend hendrerit tortor ut fringilla. Praesent fermentum orci 
+							diam, a viverra nisi commodo et. Donec vel ullamcorper dolor, ut placerat metus.
+						</p>
+					</div>
+					
+					<img id="markestisdag-img" alt="Märkesförsäljning på tisdagar">
+
+					<script>
+						var bild = document.getElementById("markestisdag-img");
+
+						function randomImage() {
+							imageArray = new Array(3);
+							imageArray[0] = new Image();
+							imageArray[0].src = "";
+							imageArray[1] = new Image();
+							imageArray[1].src = new "./Images/Campus.jpg";
+							imageArray[2] = new Image();
+							imageArray[2].src = new "./Images/campus2.jpg";
+
+							var number = math.floor(Math.random() * imageArray.length);
+							bild.src = imageArray[number].src;
+						}
+					</script>
+				</div>
+
+				<div class="info-card-container">
+					<img src="Images/mottagningen.jpg" alt="Studenter som inviger sina ovvar">
+					<div class="info-text">
+						<h2>Ovveinvigningen</h2>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean fringilla tortor nisi, vel viverra 
+							metus sollicitudin nec. Vestibulum lectus dui, vulputate ac sapien vitae, sagittis congue mi. 
+							Aliquam et condimentum dui. Phasellus ut nulla purus. Aliquam quis dolor malesuada, mattis dolor 
+							non, accumsan diam. Maecenas eleifend hendrerit tortor ut fringilla.
+						</p>
+					</div>
+				</div>
+
+				<div class="info-card-container">
+					<div class="info-text">
+						<h2>CS-dagen</h2>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean fringilla tortor nisi, vel viverra 
+							metus sollicitudin nec. Vestibulum lectus dui, vulputate ac sapien vitae, sagittis congue mi. 
+							Aliquam et condimentum dui. Phasellus ut nulla purus. Aliquam quis dolor malesuada, mattis dolor 
+							non, accumsan diam. Maecenas eleifend hendrerit tortor ut fringilla.
+						</p>
+					</div>
+					<img src="Images/LANbild1.png" alt="Nya studenter under CS-dagen">
+				</div>
+				
+				<div class="info-card-container">
+					<img src="Images/GIB.png" alt="GIB ordnar fika och häng">
+					<div class="info-text">
+						<h2>Fika och syjuntor</h2>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean fringilla tortor nisi, vel viverra 
+							metus sollicitudin nec. Vestibulum lectus dui, vulputate ac sapien vitae, sagittis congue mi. 
+							Aliquam et condimentum dui. Phasellus ut nulla purus. Aliquam quis dolor malesuada, mattis dolor 
+							non, accumsan diam. Maecenas eleifend hendrerit tortor ut fringilla.
+						</p>
+						</div>
+				</div>
+
+				<!--Behöver kolla med LAN-gruppen om vi får använda bilderna men lägger in dem tillfälligt-->
+
+				<div class="aktivitet-lan">
+					<div class="info-card-container">
+						<div class="info-text">
+							<h2>LAN-helger</h2>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean fringilla tortor nisi, vel viverra 
+								metus sollicitudin nec. Vestibulum lectus dui, vulputate ac sapien vitae, sagittis congue mi. 
+								Aliquam et condimentum dui. Phasellus ut nulla purus. Aliquam quis dolor malesuada, mattis dolor 
+								non, accumsan diam. Maecenas eleifend hendrerit tortor ut fringilla.
+							</p>
+							</div>
+						<img src="Images/LANbild1.png" alt="Deltagare som LAN:ar">
+					</div>
+
+					<div class="info-card-container">
+						<img src="Images/LANbild2.png" alt="Mario Kart-turnering under LAN-event">
+						<div class="info-text">
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean fringilla tortor nisi, vel viverra 
+								metus sollicitudin nec. Vestibulum lectus dui, vulputate ac sapien vitae, sagittis congue mi. 
+								Aliquam et condimentum dui. Phasellus ut nulla purus. Aliquam quis dolor malesuada, mattis dolor 
+								non, accumsan diam. Maecenas eleifend hendrerit tortor ut fringilla.
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="info-card-container">
+					<div class="info-text">
+						<h2>PUB:ar</h2>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean fringilla tortor nisi, vel viverra 
+							metus sollicitudin nec. Vestibulum lectus dui, vulputate ac sapien vitae, sagittis congue mi. 
+							Aliquam et condimentum dui. Phasellus ut nulla purus. Aliquam quis dolor malesuada, mattis dolor 
+							non, accumsan diam. Maecenas eleifend hendrerit tortor ut fringilla.
+						</p>
+					</div>
+					<img src="Images/mottagningen.jpg" alt="PUB anordnad av undergrupp">
+				</div>
+			</div>
+		</main>
+
+		<footer>
+			<div class="footer-links" id="contact-links">
+				<h4>Kontakt</h4>
+				<p>Företagsärenden: <a href="mailto:arbetsmarknad@cssektionen.se">arbetsmarknad@cssektionen.se</a></p>
+				<p>Trivsel: <a href="mailto:studiesocial@cssektionen.se">studiesocial@cssektionen.se</a></p>
+				<p>Övrigt: <a href="mailto:kommunikation@cssektionen.se">kommunikation@cssektionen.se</a></p>
+			</div>
+
+			<div class="middle">
+				<div class="social-media-logos">
+					<a class="instagram-link" href="https://www.instagram.com/cs_sektionen/" hreflang="sv">
+						<span class="logo">
+							<img src="Images/Instagram.png" alt="Länk till CS Instagram">
+						</span>
+					</a>
+
+					<a class="discord-link" href="https://discord.gg/XW3Ry7eZbQ" hreflang="sv">
+						<span class="logo">
+							<img src="Images/Discord.png" alt="Länk till CS Discord">
+						</span>
+					</a>
+
+					<a class="hitract-link" href="https://open.hitract.se/HitClub/1662" hreflang="sv">
+						<span class="logo">
+							<img src="Images/Hitract-ihålig.png" alt="Länk till CS Hitract">
+						</span>
+					</a>
+				</div>
+				<p>Webbdesign: Emma Edlund, Irma Eljenmyr</p>
+			</div>
+
+			<div class="footer-links" id="program-links">
+				<h4>Programsidor</h4>
+				<a href="https://www.umu.se/utbildning/program/civilingenjorsprogrammet-i-interaktion-och-design/">Civilingenjörsprogrammet
+                    i interaktion &amp; design</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/civilingenjorsprogrammet-i-teknisk-datavetenskap/">Civilingenjörsprogrammet
+                    i teknisk datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/kandidatprogrammet-i-datavetenskap/">Kandidatprogrammet i
+                    datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/masterprogrammet-i-datavetenskap/">Masterprogrammet i
+                    datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/masterprogrammet-i-artificiell-intelligens/">Masterprogrammet
+                    i artificiell intelligens</a>
+				<p> </p>
+			</div>
+
+		</footer>
+	</div>
+
+</body>
+
+</html>

@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="keywords" content="CS-sektionen, CS, sektion, datasektion, umeå, universitet, sektionsmöte, styrelsemöte, stormöte">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content ="info om sektionsmöten">
+	<meta name="author" content="Emma Edlund">
+	<link rel="icon" type="images/favicon.ico" href="Images/CS-logga.png">
+	<link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=League%20Spartan" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Tilt%20Warp" rel="stylesheet">
+	<link rel="stylesheet" href="/css/general.css">
+	<link rel="stylesheet" href="/css/newstudents.css">
+	<title> Ny student - CS-sektionen </title>
+</head>
+
+<body>
+	<div class="home-logo">
+		<a class="logo-link" href="index.html" hreflang="sv">
+			<span>
+				<img src="./Images/CS-logga.png" alt="Länk till huvudsidan">
+			</span>
+		</a>
+	</div>
+	
+	<header>
+		<nav class="navbar-wide">
+
+			<ul class="header-list1">
+				<li>
+					<button class="navitem-has-children" onclick="dropdown(1)">Om sektionen ></button>
+					<ul class="navitem-children" id="navitem-dropdown-1">
+						<li class="navitem-has-no-children"><a href="styrelsen.html">Styrelsen</a></li>
+						<li class="navitem-has-no-children"><a href="dokument.html" >Dokument</a></li>
+						<li class="navitem-has-no-children"><a href="sektionsmote.html">Sektionsmöten</a></li>
+					</ul>
+				</li>
+				<li>
+					<button class="navitem-has-children" onclick="dropdown(2)">Event ></button>
+					<ul class="navitem-children" id="navitem-dropdown-2">
+						<li class="navitem-has-no-children"><a href="kalender.html">Kalender</a></li>
+						<li class="navitem-has-no-children"><a href="aktiviteter.html">Aktiviteter</a></li>
+					</ul>
+				</li>
+				<li class="navitem-has-no-children"><a href="undergrupper.html">Undergrupper</a></li>
+			</ul>
+
+			<ul class="header-list2">
+				<li class="navitem-has-no-children">
+					<a href="newstudents.html">Ny student</a>
+				</li>
+				<li class="navitem-has-no-children">
+					<a href="companies.html">För företag</a>
+				</li>
+				<li class="contact-button">
+					<a href="contact.html">Kontakt</a>
+				</li>
+			</ul>
+		</nav>
+
+		<nav class="navbar-resp">
+			<div class="sidebar">
+				<ul class="header-list">
+					<li>
+						<button class="navitem-has-children" onclick="dropdown(1)">Om sektionen ></button>
+						<ul class="navitem-children">
+							<li class="navitem-has-no-children"><a href="styrelsen.html">Styrelsen</a></li>
+							<li class="navitem-has-no-children"><a href="dokument.html" >Dokument</a></li>
+							<li class="navitem-has-no-children"><a href="sektionsmote.html">Sektionsmöten</a></li>
+						</ul>
+					</li>
+					<li>
+						<button class="navitem-has-children" onclick="dropdown(2)">Event ></button>
+						<ul class="navitem-children">
+							<li class="navitem-has-no-children"><a href="kalender.html">Kalender</a></li>
+							<li class="navitem-has-no-children"><a href="aktiviteter.html">Aktiviteter</a></li>
+						</ul>
+					</li>
+					<li class="navitem-has-no-children"><a href="undergrupper.html">Undergrupper</a></li>
+					<li class="navitem-has-no-children"><a  href="newstudents.html">Ny student</a></li>
+					<li class="navitem-has-no-children"><a  href="companies.html">För företag</a></li>
+				</ul>
+
+				<button class="close-button" onclick="XXX">✖</button>
+			</div>
+
+			<button class="hamburger" onclick="XXX">☰</button>
+			<div class="contact-button"><a href="contact.html">Kontakt</a></div>
+		</nav>
+
+		<script>
+			/* When the user clicks on the button, 
+			toggle between hiding and showing the dropdown content */
+			function dropdown(num) {
+				document.getElementById("navitem-dropdown-"+num).classList.toggle("show");
+			}
+
+			// Close the dropdown if the user clicks outside of it
+			window.onclick = function(e) {
+			if (!e.target.matches('.navitem-has-children')) {
+				var myDropdown = document.getElementById("navitem-dropdown-"+num);
+					if (myDropdown.classList.contains('show')) {
+						myDropdown.classList.remove('show');
+					}
+				}
+			}
+		</script>
+	</header>
+	
+	<div class="container">
+		<div class="heading-frame">
+			<div class="heading-card">
+				<h1>Ny student</h1>
+				<div class="heading-card-content">
+					<h2>Hej och välkommen!</h2>
+					<p>Grattis till dig som blivit antagen till en utbildning under CS-sektionen. I början av studietiden
+					kan det kännas som mycket att hålla reda på, därför har vi gjort en checklista med 
+					saker som kan vara bra att känna till för dig som ny student. Om det är något mer du undrar över, så tveka 
+					inte att höra av dig till någon i sektionen så hjälper vi gärna till.</p>
+				</div>
+			</div>
+			<svg class="diagonal-line" preserveAspectRatio="none">
+				<line x1="0" y1="85%" x2="100%" y2="100%" stroke="var(--border-blue)" stroke-width="4" vector-effect="non-scaling-stroke"/>
+			</svg>
+		</div>
+
+		<main>
+			<div class="checklist-container">
+				<div class="collapsible-item reveal">
+					<div class="collapsible-active">
+						<div>
+							<label class="checkbox-container">
+								<input type="checkbox">
+								<span class="checkmark"></span>
+							</label>
+							<h2>Antagen? - Tacka ja!</h2>
+						</div>
+						<img src="/Images/line-angle-down-icon.svg">
+					</div>
+					<div class="collapsible-content">
+						<div class="info-text">
+							<p>Det första du bör göra är att tacka ja till din plats på antagning.se. I välkomstbrevet hittar 
+							du all info om kursstart så som hur du registrerar dig på kursen och vilken kurslitteratur som behövs.
+							Läs mer på: <a class="text-link" href="https://umu.se/student/mina-studier/ny-student/" target="_blank">umu.se/student/mina-studier/ny-student</a></p>
+						</div>
+						<img src="./Images/tackaja.WebP" alt="Student som kollar på en mobil">
+					</div>
+				</div>
+				<div class="collapsible-item reveal">
+					<div class="collapsible-active">
+						<div>
+							<label class="checkbox-container">
+								<input type="checkbox">
+								<span class="checkmark"></span>
+							</label>
+							<h2>Boende</h2>
+						</div>
+						<img src="/Images/line-angle-down-icon.svg">
+					</div>
+					<div class="collapsible-content">
+						<div class="info-text">
+							<p>Det kan vara svårt att hitta boende till skolstarten. Många bor därför provisoriskt till en början. 
+							Bostaden, Heimstaden, K2a, Rikshem, Riksbyggen, Lerstenen, Campus Living är några förslag på bostadsköer 
+							att ställa sig i. Det kan även vara värt att gå med i diverse facebook-grupper för boende i Umeå, eller 
+							höra runt med folk i din klass om de har något annat tips.</p>
+						</div>
+						<img src="./Images/tviste.jpg" alt="BLA BLA">
+					</div>
+				</div>
+				<div class="collapsible-item reveal">
+					<div class="collapsible-active">
+						<div>
+							<label class="checkbox-container">
+								<input type="checkbox"  >
+								<span class="checkmark"></span>
+							</label>
+							<h2>Kåren</h2>
+						</div>
+						<img src="/Images/line-angle-down-icon.svg">
+						
+					</div>
+					<div class="collapsible-content">
+						<div class="info-text">
+							<p>CS-sektionen är en sektion under NTK, Umeå naturvetar- och teknologkår. 
+							Som medlem får du hjälp i frågor rörande dina rättigheter samt tillgång till massor av studentrabatter, 
+							bland annat billigare kaffe i fiket Mitum. Om du inte är medlem i kåren är du inte heller medlem i CS-sektionen,
+							så passa på att bli det!</p>
+							<div class="info-text__buttons">
+								<a class="filled-button" href="https://www.ntkumea.se/medlemskap/">Bli medlem</a>
+							</div>
+						</div>
+						<img src="./Images/ntk.jpg" alt="Kåren vid campusdammen">
+					</div>
+				</div>
+				<div class="collapsible-item reveal">
+					<div class="collapsible-active">
+						<div>
+							<label class="checkbox-container">
+								<input type="checkbox"  >
+								<span class="checkmark"></span>
+							</label>
+							<h2>Mottagningen</h2>
+						</div>
+						<img src="/Images/line-angle-down-icon.svg">
+					</div>
+					<div class="collapsible-content">
+						<div class="info-text">
+							<p>Kallas även för nollning, nolle-P, inspark eller liknande. Det handlar om en eller flera 
+							veckor innan skolstart som fylls av olika aktiviteter med klassen för att ni ska få tillfälle 
+							att lära känna varandra. Det är valfritt att delta och du kan själv välja vilka event du vill gå på. 
+							Det brukar vara väldigt mycket roligt som sker och det är ett ypperligt tillfälla att knyta nya 
+							kontakter, därför är det bra att vara med i någon mån!</p>
+						</div>
+						<img src="./Images/mottagningen.jpg" alt="N0llor under mottagningen">
+					</div>
+				</div>
+				<div class="collapsible-item reveal">
+					<div class="collapsible-active">
+						<div>
+							<label class="checkbox-container">
+								<input type="checkbox"  >
+								<span class="checkmark"></span>
+							</label>
+							<h2>Hitta på campus</h2>
+						</div>
+						<img src="/Images/line-angle-down-icon.svg">
+					</div>
+					<div class="collapsible-content">
+						<div class="info-text">
+							<p>Till en början kan det vara klurigt att hitta på campus med alla olika byggnader, loftgångar och klassrum. 
+							Oroa dig inte, du kommer lära dig tillslut. Det som kan vara bra att känna till 
+							är att klassrumen i regel är döpta efter byggnad och våning. Ett tips är att ladda ner appen MazeMap 
+							där du enkelt kan söka på specifika salar.</p>
+						</div>
+						<img src="./Images/flygbild-universitet.jpg" alt="flygbild över umeå universitet">
+					</div>
+				</div>
+				<div class="collapsible-item reveal">
+					<div class="collapsible-active">
+						<div>
+							<label class="checkbox-container">
+								<input type="checkbox"  >
+								<span class="checkmark"></span>
+							</label>
+							<h2>Transport</h2>
+						</div>
+						<img src="/Images/line-angle-down-icon.svg">
+					</div>
+					<div class="collapsible-content">
+						<div class="info-text">
+							<p>Kollektivtrafiken i Umeå kallas för Ultra och i appen kan du köpa bussbiljett, se tidtabeller, etc. 
+							De flesta linjer passerar campus där Universum, Samhällsvetarhuset och Växthuset är de närmsta stationerna. Men framför allt -
+							ha cykel! Stadsdelarna ligger nära varandra så det är värt för att kunna ta sig runt på ett billigt och enkelt sätt när det inte 
+							är för mycket snö. </p>
+						</div>
+						<img src="./Images/lindellhallen-cyklar.jpg" alt="cyklar vid lindellhallen">
+					</div>
+				</div>
+				<div class="collapsible-item reveal">
+					<div class="collapsible-active">
+						<div>
+							<label class="checkbox-container">
+								<input type="checkbox"  >
+								<span class="checkmark"></span>
+							</label>
+							<h2>Kurslitteratur</h2>
+						</div>
+						<img src="/Images/line-angle-down-icon.svg">
+					</div>
+					<div class="collapsible-content">
+						<div class="info-text">
+							<p>Kurslitteratur kan vara dyrt att köpa nytt så ett tips är att köpa i andra hand. Bland annat kan du kolla på NTK’s kurslitteraturtorg och 
+							i andra facebookgrupper. Studentapan är en hemsida för att köpa begagnat kurslitteratur. Du kan även höra med dina äldrekursare om de har böcker att sälja, 
+							vilka som är relevanta, men även om de har anteckningar eller sammanfattningsdokument att dela med sig av. </p>
+						</div>
+						<img src="./Images/kurslitteratur.jpg" alt="bokhyllor">
+					</div>
+				</div>
+				<div class="collapsible-item reveal">
+					<div class="collapsible-active">
+						<div>
+							<label class="checkbox-container">
+								<input type="checkbox"  >
+								<span class="checkmark"></span>
+							</label>
+							<h2>Mat och lunchtips</h2>
+						</div>
+						<img src="/Images/line-angle-down-icon.svg">
+					</div>
+					<div class="collapsible-content">
+						<div class="info-text">
+							<p>Gör matlådor och ta med till skolan! Bestick behöver man ta med själv, så se till att alltid ha en spork i väskan! 
+							Mikrorum finns lite här och var. Ta med kaffe i en termos! I längden kommer det spara dig en hel del pengar. 
+							Har du glömt lunch så finns det flera restauranger på campus, Mitum drivs av NTK och är ett av de mer prisvärda studentcaféerna!</p>
+						</div>
+						<img src="./Images/mitum.png" alt="Kårfiket Mitum">
+					</div>
+				</div>
+				<div class="collapsible-item reveal">
+					<div class="collapsible-active">
+						<div>
+							<label class="checkbox-container">
+								<input type="checkbox"  >
+								<span class="checkmark"></span>
+							</label>
+							<h2>Origo</h2>
+						</div>
+						<img src="/Images/line-angle-down-icon.svg">
+					</div>
+					<div class="collapsible-content">
+						<div class="info-text">
+							<p>Kårhuset Origo drivs av NTK och är ett av flera kårhus. Ett kårhus är är studenternas uteställe 
+							men anordnar ibland även andra event så som pluggkvällar och liknande. Just Origo är beläget alldeles 
+							bredvid campus. Som medlem i NTK får du rabatterat inträde på Origo.</p>
+						</div>
+						<img src="./Images/Kårhuset_Origo.jpg" alt="Kårhuset origo">
+					</div>
+				</div>
+				<div class="collapsible-item reveal">
+					<div class="collapsible-active">
+						<div>
+							<label class="checkbox-container">
+								<input type="checkbox"  >
+								<span class="checkmark"></span>
+							</label>
+							<h2>IKSU</h2>
+						</div>
+						<img src="/Images/line-angle-down-icon.svg">
+					</div>
+					<div class="collapsible-content">
+						<div class="info-text">
+							<p>IKSU är en av Umeås största träningsanläggningar och är populärt bland studenter då det ligger precis vid campus. 
+							IKSU erbjuder bland annat gym, klättring, simning och mycker mer. Som student får du rabatterat medlemskap samt ytterligare 
+							rabatt om du är kårmedlem.</p>
+						</div>
+						<img src="./Images/Iksu_Sport.jpg" alt="IKSU">
+					</div>
+				</div>
+				<div class="collapsible-item reveal">
+					<div class="collapsible-active">
+						<div>
+							<label class="checkbox-container">
+								<input type="checkbox"  >
+								<span class="checkmark"></span>
+							</label>
+							<h2>Sittning</h2>
+						</div>
+						<img src="/Images/line-angle-down-icon.svg">
+					</div>
+					<div class="collapsible-content">
+						<div class="info-text">
+							<p>En sittning är ett slags studentevent där man vanligen samlas för att äta mat och festa tillsammans. Det finns både fin- och fulsittningar. 
+							Vanligtvis avslutas mottagningen med en finsittning så se till att packa med finkläderna. Sittningar hålls ofta på kårhusen.</p>
+						</div>
+						<img src="./Images/sittning-origo.jpg" alt="dukat bord origo">
+					</div>
+				</div>
+				<div class="collapsible-item reveal">
+					<div class="collapsible-active">
+						<div>
+							<label class="checkbox-container">
+								<input type="checkbox"  >
+								<span class="checkmark"></span>
+							</label>
+							<h2>Festerier</h2>
+						</div>
+						<img src="/Images/line-angle-down-icon.svg">
+					</div>
+					<div class="collapsible-content">
+						<div class="info-text">
+							<p>Festerierna ordnar fester och roliga aktiviteter för ditt program. Festeriet för datavetenskap heter Piraya Party Providers 
+							och festeriet för Interaktion & Design heter IndivID.</p>
+						</div>
+						<img src="./Images/tyska-striden.jpg" alt="tyska striden med IndivID">
+					</div>
+				</div>
+				<div class="collapsible-item reveal">
+					<div class="collapsible-active">
+						<div>
+							<label class="checkbox-container">
+								<input type="checkbox"  >
+								<span class="checkmark"></span>
+							</label>
+							<h2>Ovvar</h2>
+						</div>
+						<img src="/Images/line-angle-down-icon.svg">
+					</div>
+					<div class="collapsible-content">
+						<div class="info-text">
+							<p>Kallas även för studentoverall och det är ett traditionsenligt studentplagg som bärs på campus på tisdagar eller vid speciella 
+							tillfällen. Datavetenskaps ovvar är ljusblåa och Interaktion & Designs är khaki-färgade. Detta kan vara bra att känna till för 
+							att hitta till rätt program första dagen! När du väl får din ovve syr du på ditt namn på höger ben och några valfria märken,
+							sedan är det bara din kreativitet som hindrar dig i vad du gör med den.</p>
+						</div>
+						<img src="./Images/dataovvar.jpeg" alt="dataovvar">
+					</div>
+				</div>
+			</div>
+		</main>
+		<footer>
+			<div class="footer-links" id="contact-links">
+				<h4>Kontakt</h4>
+				<p>Företagsärenden: <a href="mailto:arbetsmarknad@cssektionen.se">arbetsmarknad@cssektionen.se</a></p>
+				<p>Trivsel: <a href="mailto:studiesocial@cssektionen.se">studiesocial@cssektionen.se</a></p>
+				<p>Övrigt: <a href="mailto:kommunikation@cssektionen.se">kommunikation@cssektionen.se</a></p>
+			</div>
+
+			<div class="middle">
+				<div class="social-media-logos">
+					<a class="instagram-link" href="https://www.instagram.com/cs_sektionen/" hreflang="sv">
+						<span class="logo">
+							<img src="./Images/Instagram.png" alt="Länk till CS Instagram">
+						</span>
+					</a>
+
+					<a class="discord-link" href="https://discord.gg/XW3Ry7eZbQ" hreflang="sv">
+						<span class="logo">
+							<img src="./Images/Discord.png" alt="Länk till CS Discord">
+						</span>
+					</a>
+
+					<a class="hitract-link" href="https://open.hitract.se/HitClub/1662" hreflang="sv">
+						<span class="logo">
+							<img src="./Images/Hitract-ihålig.png" alt="Länk till CS Hitract">
+						</span>
+					</a>
+				</div>
+				<p>Webbdesign: Emma Edlund, Irma Eljenmyr</p>
+			</div>
+
+			<div class="footer-links" id="program-links">
+				<h4>Programsidor</h4>
+				<a href="https://www.umu.se/utbildning/program/civilingenjorsprogrammet-i-interaktion-och-design/">Civilingenjörsprogrammet
+                    i interaktion &amp; design</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/civilingenjorsprogrammet-i-teknisk-datavetenskap/">Civilingenjörsprogrammet
+                    i teknisk datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/kandidatprogrammet-i-datavetenskap/">Kandidatprogrammet i
+                    datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/masterprogrammet-i-datavetenskap/">Masterprogrammet i
+                    datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/masterprogrammet-i-artificiell-intelligens/">Masterprogrammet
+                    i artificiell intelligens</a>
+				<p> </p>
+			</div>
+
+		</footer>
+	</div>
+
+	<script src="/javascript/collapsible.js"></script>
+	<script src="/javascript/scrollAnimate.js"></script>
+</body>
+
+</html>

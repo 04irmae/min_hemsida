@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="keywords" content="CS-sektionen, CS, sektion, datasektion, umeå, universitet, NTK">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content ="kontaktsida">
+	<meta name="author" content="Emma Edlund, Irma Eljenmyr">
+	<link rel="icon" type="images/favicon.ico" href="Images/CS-logga.png">
+	<link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=League%20Spartan" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Tilt%20Warp" rel="stylesheet">
+	<link rel="stylesheet" href="css/general.css">
+	<link rel="stylesheet" href="css/companies.css">
+	<title> För företag - CS-sektionen </title>
+</head>
+
+<body>
+
+	<div class="home-logo">
+		<a class="logo-link" href="index.html" hreflang="sv">
+			<span>
+				<img src="Images/CS-logga.png" alt="Länk till huvudsidan">
+			</span>
+		</a>
+	</div>
+	
+	<header>
+		<nav class="navbar-wide">
+
+			<ul class="header-list1">
+				<li>
+					<button class="navitem-has-children" onclick="dropdown(1)">Om sektionen ></button>
+					<ul class="navitem-children" id="navitem-dropdown-1">
+						<li class="navitem-has-no-children"><a href="styrelsen.html">Styrelsen</a></li>
+						<li class="navitem-has-no-children"><a href="dokument.html" >Dokument</a></li>
+						<li class="navitem-has-no-children"><a href="sektionsmote.html">Sektionsmöten</a></li>
+					</ul>
+				</li>
+				<li>
+					<button class="navitem-has-children" onclick="dropdown(2)">Event ></button>
+					<ul class="navitem-children" id="navitem-dropdown-2">
+						<li class="navitem-has-no-children"><a href="kalender.html">Kalender</a></li>
+						<li class="navitem-has-no-children"><a href="aktiviteter.html">Aktiviteter</a></li>
+					</ul>
+				</li>
+				<li class="navitem-has-no-children"><a href="undergrupper.html">Undergrupper</a></li>
+			</ul>
+
+			<ul class="header-list2">
+				<li class="navitem-has-no-children"><a href="newstudents.html">Ny student</a></li>
+				<li class="navitem-has-no-children"><a href="companies.html">För företag</a></li>
+				<li class="contact-button"><a href="contact.html">Kontakt</a></li>
+			</ul>
+		</nav>
+		<nav class="navbar-resp">
+			<div class="sidebar">
+				<ul class="header-list">
+					<li>
+						<button class="navitem-has-children" onclick="dropdown(1)">Om sektionen ></button>
+						<ul class="navitem-children">
+							<li class="navitem-has-no-children"><a href="styrelsen.html">Styrelsen</a></li>
+							<li class="navitem-has-no-children"><a href="dokument.html" >Dokument</a></li>
+							<li class="navitem-has-no-children"><a href="sektionsmote.html">Sektionsmöten</a></li>
+						</ul>
+					</li>
+					<li>
+						<button class="navitem-has-children" onclick="dropdown(2)">Event ></button>
+						<ul class="navitem-children">
+							<li class="navitem-has-no-children"><a href="kalender.html">Kalender</a></li>
+							<li class="navitem-has-no-children"><a href="aktiviteter.html">Aktiviteter</a></li>
+						</ul>
+					</li>
+					<li class="navitem-has-no-children"><a href="undergrupper.html">Undergrupper</a></li>
+					<li class="navitem-has-no-children"><a  href="newstudents.html">Ny student</a></li>
+					<li class="navitem-has-no-children"><a  href="companies.html">För företag</a></li>
+				</ul>
+
+				<button class="close-button" onclick="XXX">✖</button>
+			</div>
+
+			<button class="hamburger" onclick="XXX">☰</button>
+			<div class="contact-button"><a href="contact.html">Kontakt</a></div>
+		</nav>
+
+		<script>
+			/* When the user clicks on the button, 
+			toggle between hiding and showing the dropdown content */
+			function dropdown(num) {
+				document.getElementById("navitem-dropdown-"+num).classList.toggle("show");
+			}
+
+			// Close the dropdown if the user clicks outside of it
+			window.onclick = function(e) {
+			if (!e.target.matches('.navitem-has-children')) {
+				var myDropdown = document.getElementById("navitem-dropdown-"+num);
+					if (myDropdown.classList.contains('show')) {
+						myDropdown.classList.remove('show');
+					}
+				}
+			}
+		</script>
+	</header>
+	
+	<div class="container">
+
+		<div class="heading-frame">
+			<div class="heading-content">
+				<section class="heading-card">
+					<h1>För företag</h1>
+					<div class="card-content">
+						<p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean fringilla tortor nisi, vel viverra 
+							metus sollicitudin nec. Vestibulum lectus dui, vulputate ac sapien vitae, sagittis congue mi. 
+							Aliquam et condimentum dui. Phasellus ut nulla purus. Aliquam quis dolor malesuada, mattis dolor 
+							non, accumsan diam. Maecenas eleifend hendrerit tortor ut fringilla.
+						</p>
+					</div>
+				</section>
+			</div>
+			<svg class="diagonal-line" preserveAspectRatio="none">
+				<line x1="0" y1="85%" x2="100%" y2="100%" stroke="var(--border-blue)" stroke-width="4" vector-effect="non-scaling-stroke"/>
+			</svg>
+		</div>
+
+		<main id="main">
+
+			<div class="våra-medlemmar">
+				<h2>Nå ut till våra medlemmar</h2>
+				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean fringilla tortor nisi, vel viverra 
+					metus sollicitudin nec. Vestibulum lectus dui, vulputate ac sapien vitae, sagittis congue mi. 
+					Aliquam et condimentum dui. Phasellus ut nulla purus. Aliquam quis dolor malesuada, mattis dolor 
+					non, accumsan diam. Maecenas eleifend hendrerit tortor ut fringilla.</p>
+			</div>
+			
+				<div class="pris-tabell">
+					<div class="tabell-text">
+						<h2>Marknadsföringsmöjligheter</h2>
+						<p>Kort intro av vad vi erbjuder, lite beskrivning och sånt.</p>
+					</div>
+
+					<div class="program-card">
+						<table>
+							<tr>
+								<th>Alternativ</th>
+								<th class="line-cell" style="width:55%">Beskrivning</th>
+								<th style="width:15%">Pris</th>
+							</tr>
+
+							<tr>
+								<td>Affischering</td>
+								<td class="line-cell">Vi skriver ut och sätter upp era posters i de byggnader där våra medlemmar
+									rör sig mest</td>
+								<td>2000:-</td>
+							</tr>
+
+							<tr>
+								<td>Stories på Instagram och Facebook</td>
+								<td class="line-cell">Vi skapar och lägger upp stories som är tillgängliga i 24 timmar</td>
+								<td>1000:-</td>
+							</tr>
+
+							<tr>
+								<td>Fast inlägg på sociala medier + Discord-utskick</td>
+								<td class="line-cell">Vi skapar och lägger upp ett inlägg som stannar i vårt flöde, samt gör
+									ett utskick i vår Discord-server
+								</td>
+								<td>3000:-</td>
+							</tr>
+
+							<tr>
+								<td>Delning av era inlägg</td>
+								<td class="line-cell">Vi repostar ert inlägg på våra Instagram- och Facebook-konton</td>
+								<td>500:-</td>
+							</tr>
+						</table>
+					</div>
+				</div>
+
+			<div class="contact-arbetsmarknad">
+				<div class="contact-text">
+					<h2>Kontakta arbetsmarknadsutskottet</h2>
+					<p>Är ditt företag intresserade av möjligheten att marknadsföra er till våra medlemmar? Vill ni 
+						hitta intresserade av era exjobb eller traineeprogram? Eller har ni frågor och funderingar om 
+						marknadsföringsmöjligheterna vi erbjuder? Kontakta vårt arbetsmarknadsutskott för att höra mer!
+					</p>
+				</div>
+
+				<div class="small-info-card">
+					<h3>Företagsärenden</h3>
+					<a href="mailto:arbetsmarknad@cssektionen.se">arbetsmarknad@cssektionen.se</a>
+				</div>
+			</div>
+
+		</main>
+
+		<footer>
+			<div class="footer-links" id="contact-links">
+				<h4>Kontakt</h4>
+				<p>Företagsärenden: <a href="mailto:arbetsmarknad@cssektionen.se">arbetsmarknad@cssektionen.se</a></p>
+				<p>Trivsel: <a href="mailto:studiesocial@cssektionen.se">studiesocial@cssektionen.se</a></p>
+				<p>Övrigt: <a href="mailto:kommunikation@cssektionen.se">kommunikation@cssektionen.se</a></p>
+			</div>
+
+			<div class="middle">
+				<div class="social-media-logos">
+					<a class="instagram-link" href="https://www.instagram.com/cs_sektionen/" hreflang="sv">
+						<span class="logo">
+							<img src="Images/Instagram.png" alt="Länk till CS Instagram">
+						</span>
+					</a>
+
+					<a class="discord-link" href="https://discord.gg/XW3Ry7eZbQ" hreflang="sv">
+						<span class="logo">
+							<img src="Images/Discord.png" alt="Länk till CS Discord">
+						</span>
+					</a>
+
+					<a class="hitract-link" href="https://open.hitract.se/HitClub/1662" hreflang="sv">
+						<span class="logo">
+							<img src="Images/Hitract-ihålig.png" alt="Länk till CS Hitract">
+						</span>
+					</a>
+				</div>
+				<p>Webbdesgn: Emma Edlund, Irma Eljenmyr</p>
+			</div>
+
+			<div class="footer-links" id="program-links">
+				<h4>Programsidor</h4>
+				<a href="https://www.umu.se/utbildning/program/civilingenjorsprogrammet-i-interaktion-och-design/">Civilingenjörsprogrammet
+                    i interaktion &amp; design</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/civilingenjorsprogrammet-i-teknisk-datavetenskap/">Civilingenjörsprogrammet
+                    i teknisk datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/kandidatprogrammet-i-datavetenskap/">Kandidatprogrammet i
+                    datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/masterprogrammet-i-datavetenskap/">Masterprogrammet i
+                    datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/masterprogrammet-i-artificiell-intelligens/">Masterprogrammet
+                    i artificiell intelligens</a>
+				<p> </p>
+			</div>
+
+		</footer>
+	</div>
+
+</body>
+
+</html>

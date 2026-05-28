@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="keywords" content="CS-sektionen, CS, sektion, datasektion, umeå, universitet, sektionsmöte, styrelsemöte, stormöte">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content ="info om sektionsmöten">
+	<meta name="author" content="Emma Edlund">
+	<link rel="icon" type="images/favicon.ico" href="Images/CS-logga.png">
+	<link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=League%20Spartan" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Tilt%20Warp" rel="stylesheet">
+	<link rel="stylesheet" href="/css/general.css">
+	<link rel="stylesheet" href="/css/sektionsmote.css">
+	<title> Sektionsmöten - CS-sektionen</title>
+</head>
+
+<body>
+	<div class="home-logo">
+		<a class="logo-link" href="index.html" hreflang="sv">
+			<span>
+				<img src="./Images/CS-logga.png" alt="Länk till huvudsidan">
+			</span>
+		</a>
+	</div>
+	
+	<header>
+		<nav class="navbar-wide">
+
+			<ul class="header-list1">
+				<li>
+					<button class="navitem-has-children" onclick="dropdown(1)">Om sektionen ></button>
+					<ul class="navitem-children" id="navitem-dropdown-1">
+						<li class="navitem-has-no-children"><a href="styrelsen.html">Styrelsen</a></li>
+						<li class="navitem-has-no-children"><a href="dokument.html" >Dokument</a></li>
+						<li class="navitem-has-no-children"><a href="sektionsmote.html">Sektionsmöten</a></li>
+					</ul>
+				</li>
+				<li>
+					<button class="navitem-has-children" onclick="dropdown(2)">Event ></button>
+					<ul class="navitem-children" id="navitem-dropdown-2">
+						<li class="navitem-has-no-children"><a href="kalender.html">Kalender</a></li>
+						<li class="navitem-has-no-children"><a href="aktiviteter.html">Aktiviteter</a></li>
+					</ul>
+				</li>
+				<li class="navitem-has-no-children"><a href="undergrupper.html">Undergrupper</a></li>
+			</ul>
+
+			<ul class="header-list2">
+				<li class="navitem-has-no-children">
+					<a href="newstudents.html">Ny student</a>
+				</li>
+				<li class="navitem-has-no-children">
+					<a href="companies.html">För företag</a>
+				</li>
+				<li class="contact-button">
+					<a href="contact.html">Kontakt</a>
+				</li>
+			</ul>
+		</nav>
+		<nav class="navbar-resp">
+			<div class="sidebar">
+				<ul class="header-list">
+					<li>
+						<button class="navitem-has-children" onclick="dropdown(1)">Om sektionen ></button>
+						<ul class="navitem-children">
+							<li class="navitem-has-no-children"><a href="styrelsen.html">Styrelsen</a></li>
+							<li class="navitem-has-no-children"><a href="dokument.html" >Dokument</a></li>
+							<li class="navitem-has-no-children"><a href="sektionsmote.html">Sektionsmöten</a></li>
+						</ul>
+					</li>
+					<li>
+						<button class="navitem-has-children" onclick="dropdown(2)">Event ></button>
+						<ul class="navitem-children">
+							<li class="navitem-has-no-children"><a href="kalender.html">Kalender</a></li>
+							<li class="navitem-has-no-children"><a href="aktiviteter.html">Aktiviteter</a></li>
+						</ul>
+					</li>
+					<li class="navitem-has-no-children"><a href="undergrupper.html">Undergrupper</a></li>
+					<li class="navitem-has-no-children"><a  href="newstudents.html">Ny student</a></li>
+					<li class="navitem-has-no-children"><a  href="companies.html">För företag</a></li>
+				</ul>
+
+				<button class="close-button" onclick="XXX">✖</button>
+			</div>
+
+			<button class="hamburger" onclick="XXX">☰</button>
+			<div class="contact-button"><a href="contact.html">Kontakt</a></div>
+		</nav>
+
+		<script>
+			/* When the user clicks on the button, 
+			toggle between hiding and showing the dropdown content */
+			function dropdown(num) {
+				document.getElementById("navitem-dropdown-"+num).classList.toggle("show");
+			}
+
+			// Close the dropdown if the user clicks outside of it
+			window.onclick = function(e) {
+			if (!e.target.matches('.navitem-has-children')) {
+				var myDropdown = document.getElementById("navitem-dropdown-"+num);
+					if (myDropdown.classList.contains('show')) {
+						myDropdown.classList.remove('show');
+					}
+				}
+			}
+		</script>
+	</header>
+	
+	<div class="container">
+		<div class="heading-frame">
+			<div class="heading-card">
+				<h1>Sektionsmöten</h1>
+				<div class="heading-card-content">
+					<h2>Vadå möten?</h2>
+					<p>Sektionsmöten är till för att samordna och fatta beslut kring sektionens arbete. 
+					De hålls både som styrelsemöten, där styrelsen planerar och följer upp det löpande arbetet, 
+					och som stormöten, där alla medlemmar kan delta, diskutera frågor och vara 
+					med och påverka beslut som rör sektionen. Denna sida är utformad för att göra processen med 
+					stormöten så enkel som möjligt, så att du kan påverka både dina studier och ditt studentliv. 
+					På denna sida kan du lära dig allt om hur man skriver en motion till hur du startar en undergrupp
+					för att så lätt som möjligt kunna engagera dig i ditt studentliv.</p>
+				</div>
+			</div>
+			<svg class="diagonal-line" preserveAspectRatio="none">
+				<line x1="0" y1="85%" x2="100%" y2="100%" stroke="var(--border-blue)" stroke-width="4" vector-effect="non-scaling-stroke"/>
+			</svg>
+		</div>
+		
+		<main id="main">
+			<div class="info-card-container reveal">
+				<img src="./Images/walking.jpg" alt="studenter som går">
+				<div class="info-text">
+					<h2>Stormöte</h2>
+					<p>Ett stormöte är ett tillfälle som hålls en gång per termin där alla medlemmar kan samlas, få koll på vad 
+					som händer i sektionen och vara med och påverka beslut. Det är här du kan lyfta idéer, åsikter och frågor, och 
+					tillsammans komma fram till vad sektionen ska göra framåt. Att dyka upp och engagera sig på stormöten är viktigt 
+					eftersom det ger dig en chans att säga vad du tycker och påverka sektionens utveckling. Ju fler som är med, desto 
+					bättre blir besluten och samtidigt stärker det gemenskapen och engagemanget i sektionen.</p>
+				</div>
+			</div>
+
+			<div class="info-card-container reveal">
+				<div class="info-text">
+					<h2>Styrelsemöte</h2>
+					<p>Styrelsemöten är till för att hålla koll på det dagliga arbetet i sektionen och se till att saker faktiskt blir gjorda. 
+					Här planerar styrelsen, pratar igenom aktuella frågor och fattar beslut som driver sektionen framåt. 
+					För att allt ska vara öppet och tydligt finns protokoll och andra dokument från styrelsemötena sparade 
+					och tillgängliga för alla som vill kika. Det gör det lätt att hänga med i vad som händer, även om man inte 
+					själv sitter i styrelsen.</p>
+				</div>
+				<img src="./Images/styrelsemote.jpg" alt="BLA BLA">
+			</div>
+
+			<div class="info-card-container reveal" id="motion">
+				<div class="info-text">
+					<h2>Motion</h2>
+					<p>Genom att skriva en motion får du som medlem möjlighet att göra din röst hörd och påverka både studier och gemenskap. 
+					Det är ett enkelt och konkret sätt att engagera sig och bidra till att sektionen utvecklas utifrån medlemmarnas behov och idéer.
+					En motion kan innehålla allt möjligt, som att bilda en ny undergrupp eller ge mer ekonomiskt stöd till något evenemang.</p>
+					<div class="info-text__buttons">
+						<a class="filled-button" href="../contact.html#motioner">Lämna en motion</a>
+					</div>
+				</div>
+				<div class="info-text">
+					<h2>Nominering</h2>
+					<p>Under vårens stormöte väljs alltid en ny styrelse ut till sektionen. Engagerade studenter behövs för att driva frågor, 
+					ordna aktiviteter och representera medlemmarnas intressen. Genom att skicka in en nominering lyfter du fram en person som du tror skulle
+					göra ett bra jobb och bidra med nya perspektiv för sektionens arbete. Det kan vara dig själv eller någon annan.</p>
+					<div class="info-text__buttons">
+						<a class="filled-button" href="framtida länk till formulär">Nominera</a>
+					</div>
+				</div>
+			</div>
+		</main>
+
+		<footer>
+			<div class="footer-links" id="contact-links">
+				<h4>Kontakt</h4>
+				<p>Företagsärenden: <a href="mailto:arbetsmarknad@cssektionen.se">arbetsmarknad@cssektionen.se</a></p>
+				<p>Trivsel: <a href="mailto:studiesocial@cssektionen.se">studiesocial@cssektionen.se</a></p>
+				<p>Övrigt: <a href="mailto:kommunikation@cssektionen.se">kommunikation@cssektionen.se</a></p>
+			</div>
+
+			<div class="middle">
+				<div class="social-media-logos">
+					<a class="instagram-link" href="https://www.instagram.com/cs_sektionen/" hreflang="sv">
+						<span class="logo">
+							<img src="./Images/Instagram.png" alt="Länk till CS Instagram">
+						</span>
+					</a>
+
+					<a class="discord-link" href="https://discord.gg/XW3Ry7eZbQ" hreflang="sv">
+						<span class="logo">
+							<img src="./Images/Discord.png" alt="Länk till CS Discord">
+						</span>
+					</a>
+
+					<a class="hitract-link" href="https://open.hitract.se/HitClub/1662" hreflang="sv">
+						<span class="logo">
+							<img src="./Images/Hitract-ihålig.png" alt="Länk till CS Hitract">
+						</span>
+					</a>
+				</div>
+				<p>Webbdesign: Emma Edlund, Irma Eljenmyr</p>
+			</div>
+
+			<div class="footer-links" id="program-links">
+				<h4>Programsidor</h4>
+				<a href="https://www.umu.se/utbildning/program/civilingenjorsprogrammet-i-interaktion-och-design/">Civilingenjörsprogrammet
+                    i interaktion &amp; design</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/civilingenjorsprogrammet-i-teknisk-datavetenskap/">Civilingenjörsprogrammet
+                    i teknisk datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/kandidatprogrammet-i-datavetenskap/">Kandidatprogrammet i
+                    datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/masterprogrammet-i-datavetenskap/">Masterprogrammet i
+                    datavetenskap</a>
+				<p> </p>
+				<a href="https://www.umu.se/utbildning/program/masterprogrammet-i-artificiell-intelligens/">Masterprogrammet
+                    i artificiell intelligens</a>
+				<p> </p>
+			</div>
+
+		</footer>
+	</div>
+	<script src="/javascript/scrollAnimate.js"></script>
+</body>
+
+</html>
